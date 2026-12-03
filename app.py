@@ -18,11 +18,18 @@ import streamlit as st
 DIR = Path(__file__).parent
 
 # ----------------------------------------------------------------- Paleta / estilo
-SURFACE = "#14231a"
-TEXT = "#e8efe9"
-TEXT_2 = "#9fb3a6"
-GRID = "rgba(232,239,233,0.08)"
+# Todos los colores son explícitos: la app NO depende del tema del navegador ni del
+# tema de Streamlit (claro/oscuro). .streamlit/config.toml fija además base="dark".
+BG = "#0d1611"          # fondo de página
+SIDEBAR_BG = "#0a120d"  # fondo de barra lateral
+SURFACE = "#14231a"     # tarjetas y paneles
+INPUT_BG = "#1a2c21"    # cajas de entrada
+BORDER = "#2a4434"
+TEXT = "#e8efe9"        # contraste 15.9:1 sobre BG
+TEXT_2 = "#a9bcaf"      # contraste 9.4:1 sobre BG
+GRID = "rgba(232,239,233,0.10)"
 ACCENT = "#3fae6a"
+ACCENT_DARK = "#1f6b3f"  # botón/etiquetas con texto blanco (contraste 6.6:1)
 
 ESTADOS = ["Bueno", "Regular", "Malo", "Crítico"]
 COLOR_ESTADO = {"Bueno": "#0aac23", "Regular": "#fbb315", "Malo": "#f18a59", "Crítico": "#dc3c3d"}
@@ -36,19 +43,78 @@ st.set_page_config(page_title="Arbolado urbano · SDA Bogotá", page_icon="🌳"
 
 st.markdown(f"""
 <style>
+  /* ---------- Base oscura forzada (independiente del tema del navegador/Streamlit) ---------- */
+  :root {{color-scheme: dark;}}
+  html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"],
+  [data-testid="stHeader"], [data-testid="stBottom"] > div {{background-color:{BG} !important; color:{TEXT};}}
+  [data-testid="stSidebar"], [data-testid="stSidebar"] > div {{background-color:{SIDEBAR_BG} !important;}}
+  [data-testid="stSidebar"] {{border-right: 1px solid #1f3327;}}
+  .stApp :is(h1, h2, h3, h4, h5, h6) {{color:{TEXT} !important;}}
+  .stApp [data-testid="stMarkdownContainer"] :is(p, li, strong, b, em) {{color:{TEXT};}}
+  .stApp [data-testid="stWidgetLabel"], .stApp [data-testid="stWidgetLabel"] * {{color:{TEXT} !important;}}
+  .stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] * {{color:{TEXT_2} !important;}}
+  .stApp hr {{border-color:{BORDER} !important; background-color:{BORDER} !important;}}
+  .stApp [data-testid="stHeader"] :is(button, a, span, svg) {{color:{TEXT} !important; fill:{TEXT};}}
+  .stApp [data-testid="stTooltipIcon"] svg, .stApp [data-testid="stTooltipHoverTarget"] svg {{color:{TEXT_2} !important;}}
+  .stApp [data-testid="stSpinner"] * {{color:{TEXT} !important;}}
+
+  /* Cajas de selección / multiselección y su menú desplegable */
+  .stApp [data-baseweb="select"] > div {{background-color:{INPUT_BG} !important; border-color:{BORDER} !important;
+      color:{TEXT} !important;}}
+  .stApp [data-baseweb="select"] :is(input, div, span) {{color:{TEXT};}}
+  .stApp [data-baseweb="select"] svg {{color:{TEXT_2} !important; fill:{TEXT_2} !important;}}
+  .stApp [data-baseweb="tag"] {{background-color:{ACCENT_DARK} !important; border:1px solid {ACCENT};}}
+  .stApp [data-baseweb="tag"] :is(span, svg) {{color:#ffffff !important; fill:#ffffff !important;}}
+  [data-baseweb="popover"] :is(ul, li, [role="listbox"], [role="option"]) {{background-color:{INPUT_BG} !important;
+      color:{TEXT} !important;}}
+  [data-baseweb="popover"] [role="option"]:hover, [data-baseweb="popover"] [aria-selected="true"]
+      {{background-color:{ACCENT_DARK} !important; color:#ffffff !important;}}
+
+  /* Slider, radio, checkbox, toggle */
+  .stApp [data-testid="stSliderThumbValue"], .stApp [data-testid="stSliderTickBarMin"],
+  .stApp [data-testid="stSliderTickBarMax"] {{color:{TEXT} !important;}}
+  .stApp [data-baseweb="slider"] [role="slider"] {{background-color:{ACCENT} !important;
+      box-shadow: 0 0 0 2px {BG};}}
+  .stApp label[data-baseweb="radio"] > div:first-child {{background-color:{INPUT_BG} !important;
+      box-shadow: inset 0 0 0 1px {TEXT_2};}}
+  .stApp label[data-baseweb="radio"]:has(input:checked) > div:first-child {{background-color:{ACCENT} !important;
+      box-shadow:none;}}
+  .stApp label[data-baseweb="radio"] > div:first-child > div {{background-color:{BG} !important;}}
+  .stApp [data-testid="stRadio"] label p, .stApp [data-testid="stCheckbox"] label p,
+  .stApp .stToggle label p {{color:{TEXT} !important;}}
+
+  /* Botones (descarga) */
+  .stApp .stDownloadButton button, .stApp [data-testid="stBaseButton-primary"] {{
+      background-color:{ACCENT_DARK} !important; border:1px solid {ACCENT} !important; color:#ffffff !important;}}
+  .stApp .stDownloadButton button:hover {{background-color:{ACCENT} !important; color:#06110a !important;}}
+  .stApp .stDownloadButton button * {{color:inherit !important;}}
+  .stApp .stDownloadButton button:disabled {{background-color:{INPUT_BG} !important; color:{TEXT_2} !important;
+      border-color:{BORDER} !important;}}
+
+  /* Mensajes info / warning / error */
+  .stApp [data-testid="stAlertContainer"] {{background-color:#1d2a20 !important; border:1px solid {BORDER};}}
+  .stApp [data-testid="stAlertContainer"] * {{color:{TEXT} !important;}}
+
+  /* Atribución del mapa base (enlaces legibles sobre fondo oscuro) */
+  .stApp .maplibregl-ctrl-attrib {{background-color:rgba(10,18,13,.85) !important; color:{TEXT_2} !important;}}
+  .stApp .maplibregl-ctrl-attrib a {{color:{TEXT} !important; text-decoration:underline;}}
+
+  /* Tabla: marco oscuro (las celdas se colorean con pandas Styler en el código) */
+  .stApp [data-testid="stDataFrame"] {{background-color:{SURFACE}; border:1px solid {BORDER}; border-radius:8px;}}
+
+  /* ---------- Componentes propios ---------- */
   .block-container {{padding-top: 1.6rem; padding-bottom: 2rem; max-width: 1500px;}}
-  [data-testid="stSidebar"] {{background: #0a120d; border-right: 1px solid #1f3327;}}
   .encabezado {{display:flex; align-items:center; gap:16px; padding:18px 22px; border-radius:12px;
       background: linear-gradient(90deg,#123522 0%,#0f2419 60%,#0d1611 100%); border:1px solid #1f3a2a;}}
   .encabezado h1 {{font-size:1.55rem; margin:0; color:{TEXT}; font-weight:650; letter-spacing:-.01em;}}
-  .encabezado p {{margin:2px 0 0 0; color:{TEXT_2}; font-size:.92rem;}}
+  .stApp .encabezado p {{margin:2px 0 0 0; color:{TEXT_2} !important; font-size:.92rem;}}
   .sello {{font-size:2.2rem; line-height:1;}}
   .kpi {{background:{SURFACE}; border:1px solid #1f3327; border-radius:12px; padding:14px 16px 12px;
          height:100%;}}
-  .kpi .lbl {{color:{TEXT_2}; font-size:.78rem; text-transform:uppercase; letter-spacing:.04em;}}
-  .kpi .val {{color:{TEXT}; font-size:1.85rem; font-weight:650; line-height:1.15; margin-top:4px;
+  .kpi .lbl {{color:{TEXT_2} !important; font-size:.78rem; text-transform:uppercase; letter-spacing:.04em;}}
+  .kpi .val {{color:{TEXT} !important; font-size:1.85rem; font-weight:650; line-height:1.15; margin-top:4px;
               font-variant-numeric: tabular-nums;}}
-  .kpi .sub {{color:{TEXT_2}; font-size:.8rem; margin-top:2px;}}
+  .kpi .sub {{color:{TEXT_2} !important; font-size:.8rem; margin-top:2px;}}
   .kpi.alerta {{border-left:4px solid #dc3c3d;}}
   .kpi.ok {{border-left:4px solid {ACCENT};}}
   .tag-sim {{display:inline-block; font-size:.66rem; padding:1px 6px; border-radius:6px; margin-left:6px;
@@ -58,9 +124,10 @@ st.markdown(f"""
               background:#12321f; color:#6fd497; border:1px solid #1f5233; vertical-align:middle;
               text-transform:none; letter-spacing:0;}}
   h3 {{font-size:1.08rem !important; font-weight:600 !important; margin-bottom:.2rem !important;}}
-  .nota {{color:{TEXT_2}; font-size:.8rem;}}
+  .stApp .nota {{color:{TEXT_2} !important; font-size:.8rem;}}
   .aviso {{background:#2a2410; border:1px solid #5a4818; color:#f3d48a; padding:10px 14px;
            border-radius:10px; font-size:.84rem;}}
+  .stApp .aviso b {{color:#ffe7a8 !important;}}
 </style>
 """, unsafe_allow_html=True)
 
@@ -82,17 +149,23 @@ if not (DIR / "arbolado_bogota.csv").exists():
 df, talas, universo = cargar()
 
 
+HOVER = dict(bgcolor=SIDEBAR_BG, bordercolor=ACCENT, font=dict(color=TEXT, size=12))
+MODEBAR = dict(bgcolor="rgba(13,22,17,0.7)", color=TEXT_2, activecolor=TEXT)
+
+
 def layout_base(fig: go.Figure, alto: int, **kw) -> go.Figure:
     fig.update_layout(
         height=alto, margin=dict(l=8, r=16, t=30, b=36),
-        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
-        font=dict(color=TEXT, size=12), hoverlabel=dict(bgcolor="#0a120d", font_size=12),
+        paper_bgcolor=BG, plot_bgcolor=BG,          # fondo explícito: no depende del tema
+        font=dict(color=TEXT, size=12), hoverlabel=HOVER, modebar=MODEBAR,
         legend=dict(orientation="h", y=1.02, yanchor="bottom", x=0, bgcolor="rgba(0,0,0,0)",
                     font=dict(color=TEXT_2), traceorder="normal"),
         barcornerradius=4, **kw,
     )
-    fig.update_xaxes(gridcolor=GRID, zeroline=False, color=TEXT_2, automargin=True)
-    fig.update_yaxes(gridcolor="rgba(0,0,0,0)", zeroline=False, color=TEXT, automargin=True)
+    fig.update_xaxes(gridcolor=GRID, zeroline=False, color=TEXT_2, linecolor=BORDER,
+                     tickfont=dict(color=TEXT_2), automargin=True)
+    fig.update_yaxes(gridcolor="rgba(0,0,0,0)", zeroline=False, color=TEXT, linecolor=BORDER,
+                     tickfont=dict(color=TEXT), automargin=True)
     return fig
 
 
@@ -262,10 +335,11 @@ with c_mapa:
     fig.update_layout(
         map=dict(style="carto-darkmatter", zoom=12.1 if len(set(f["localidad"])) > 1 else 12.8,
                  center=dict(lat=float(f["latitud"].mean()), lon=float(f["longitud"].mean()))),
-        height=560, margin=dict(l=0, r=0, t=0, b=0), paper_bgcolor="rgba(0,0,0,0)",
+        height=560, margin=dict(l=0, r=0, t=0, b=0), paper_bgcolor=BG, font=dict(color=TEXT),
+        modebar=MODEBAR,
         legend=dict(x=.01, y=.99, bgcolor="rgba(10,18,13,.85)", bordercolor="#1f3327", borderwidth=1,
                     font=dict(color=TEXT, size=12)),
-        hoverlabel=dict(bgcolor="#0a120d", font_size=12),
+        hoverlabel=HOVER,
     )
     st.plotly_chart(fig, theme=None, config=CONFIG_PLOTLY)
     st.markdown('<div style="height:34px"></div><span class="nota">Estado fitosanitario <span class="tag-sim">simulado</span>. '
@@ -391,20 +465,29 @@ st.markdown('### Árboles prioritarios para intervención <span class="tag-sim">
 prio = f[f["estado_fitosanitario"].isin(["Crítico", "Malo"]) | f["amenaza_volcamiento"]].copy()
 prio["_orden"] = prio["amenaza_volcamiento"].astype(int) * 10 + prio["estado_fitosanitario"].cat.codes
 prio = prio.sort_values(["_orden", "altura_m"], ascending=False)
+tabla = prio[["codigo_arbol", "nombre_comun", "localidad", "upz", "emplazamiento", "altura_m", "dap_cm",
+              "estado_fitosanitario", "intervencion_sugerida", "amenaza_volcamiento", "latitud",
+              "longitud"]].head(500)
+tabla["estado_fitosanitario"] = tabla["estado_fitosanitario"].astype(str)
+tabla["amenaza_volcamiento"] = np.where(tabla["amenaza_volcamiento"], "⚠ Sí", "—")
+# Colores de celda explícitos: la tabla se lee igual con cualquier tema.
+estilo = (
+    tabla.style
+    .set_properties(**{"background-color": SURFACE, "color": TEXT})
+    .map(lambda v: f"color: {COLOR_ESTADO.get(v, TEXT)}; font-weight: 600", subset=["estado_fitosanitario"])
+    .map(lambda v: f"color: {'#fbb315' if v != '—' else TEXT_2}", subset=["amenaza_volcamiento"])
+    .format({"altura_m": "{:.1f}", "dap_cm": "{:.0f}", "latitud": "{:.5f}", "longitud": "{:.5f}"})
+)
 st.dataframe(
-    prio[["codigo_arbol", "nombre_comun", "localidad", "upz", "emplazamiento", "altura_m", "dap_cm",
-          "estado_fitosanitario", "intervencion_sugerida", "amenaza_volcamiento", "latitud", "longitud"]]
-    .head(500),
+    estilo,
     width="stretch", hide_index=True, height=320,
     column_config={
         "codigo_arbol": "Código", "nombre_comun": "Especie", "localidad": "Localidad", "upz": "UPZ",
         "emplazamiento": "Emplazamiento",
-        "altura_m": st.column_config.NumberColumn("Altura (m)", format="%.1f"),
-        "dap_cm": st.column_config.NumberColumn("DAP (cm)", format="%.0f"),
+        "altura_m": "Altura (m)", "dap_cm": "DAP (cm)",
         "estado_fitosanitario": "Estado", "intervencion_sugerida": "Intervención",
-        "amenaza_volcamiento": st.column_config.CheckboxColumn("Amenaza volcamiento"),
-        "latitud": st.column_config.NumberColumn("Lat", format="%.5f"),
-        "longitud": st.column_config.NumberColumn("Lon", format="%.5f"),
+        "amenaza_volcamiento": "Amenaza volcamiento",
+        "latitud": "Lat", "longitud": "Lon",
     },
 )
 st.caption(f"{len(prio):,} árboles prioritarios (se muestran hasta 500). Orden: amenaza de volcamiento "

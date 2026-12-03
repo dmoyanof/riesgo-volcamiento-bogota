@@ -22,3 +22,11 @@ localidad, UPZ, emplazamiento, altura, coordenadas, fecha, talas y amenaza de vo
 El servicio público del JBB no publica DAP ni estado fitosanitario. La simulación usa la altura real (alometría)
 y señales reales de riesgo (género, altura, emplazamiento, tasa de tala de la especie, amenaza registrada).
 Reemplazar con los datos de campo del SIGAU interno antes de cualquier uso operativo.
+
+## Despliegue en Streamlit Community Cloud
+- Suba también la carpeta oculta **`.streamlit/`** (con `config.toml`) en la **raíz del repositorio**.
+  Finder y la carga web de GitHub omiten las carpetas que empiezan con punto: verifique con
+  `git ls-files .streamlit` o en la página del repositorio.
+- `config.toml` fija `base = "dark"`. Además, `app.py` define todos sus colores de forma explícita
+  (CSS, tarjetas, tabla y gráficos), por lo que se mantiene oscuro y legible aunque el visitante
+  cambie el tema desde ⋮ → Settings.
