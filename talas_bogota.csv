@@ -1,0 +1,441 @@
+codigo_arbol,nombre_comun,nombre_cientifico,localidad,fecha_tala,anio_tala,latitud,longitud,origen
+02010102000003,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-04-03,2025,4.6306507,-74.0663842,Exótica
+02010102000008,"Cerezo, capuli",Prunus serotina,Chapinero,2026-07-29,2026,4.6306257,-74.0660451,Exótica
+02010104000010,Caucho sabanero,Ficus soatensis,Chapinero,2025-12-05,2025,4.6358602,-74.0657567,Nativa
+02010104000213,Araucaria,Araucaria excelsa,Chapinero,2026-02-16,2026,4.6355297,-74.0642446,Exótica
+02010202000029,Caucho sabanero,Ficus soatensis,Chapinero,2025-04-02,2025,4.6436049,-74.0633917,Nativa
+02010202000122,Caucho sabanero,Ficus soatensis,Chapinero,2026-07-25,2026,4.6433985,-74.0627929,Nativa
+02010203000164,Cerezo,Prunus serotina,Chapinero,2025-05-22,2025,4.6453425,-74.0616485,Exótica
+02010301000210,"Liquidambar, estoraque",Liquidambar styraciflua,Chapinero,2025-04-26,2025,4.6528203,-74.0616692,Exótica
+02010303000149,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Chapinero,2026-02-25,2026,4.6543768,-74.0591094,Exótica
+02010401000213,Caucho sabanero,Ficus soatensis,Chapinero,2025-11-11,2025,4.6567524,-74.0581222,Nativa
+02010402000125,Guayacan de Manizales,Lafoensia acuminata,Chapinero,2026-07-30,2026,4.6613083,-74.0589447,Nativa
+02010404000051,Acacia japonesa,Acacia melanoxylon,Chapinero,2024-07-18,2024,4.6601039,-74.0549713,Exótica
+02010405000214,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-08-19,2026,4.6616445,-74.0523328,Exótica
+02010405000215,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-08-19,2026,4.6616593,-74.0523502,Exótica
+02010405000368,Eucalipto plateado,Eucalyptus cinerea,Chapinero,2025-05-15,2025,4.6596481,-74.0524914,Exótica
+02010502000109,Sauce lloron,Salix humboldtiana,Chapinero,2026-07-30,2026,4.6652211,-74.0558929,Nativa
+02010503000044,"Urapán, Fresno",Fraxinus chinensis,Chapinero,2026-08-15,2026,4.6635146,-74.0581101,Exótica
+02010503000074,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Chapinero,2025-07-04,2025,4.6658212,-74.0600153,Exótica
+02010503000075,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Chapinero,2025-07-04,2025,4.6658885,-74.0600018,Exótica
+02010503000103,Guayacan de Manizales,Lafoensia acuminata,Chapinero,2026-02-25,2026,4.6650895,-74.0596828,Nativa
+02010503000172,"Cerezo, capuli",Prunus serotina,Chapinero,2025-05-08,2025,4.6645968,-74.05951,Exótica
+02010503000243,Falso pimiento,Schinus molle,Chapinero,2026-07-23,2026,4.66532,-74.059026,Exótica
+02010503000250,Falso pimiento,Schinus molle,Chapinero,2026-07-23,2026,4.6654004,-74.058984,Exótica
+02010503000253,Falso pimiento,Schinus molle,Chapinero,2026-07-23,2026,4.6652326,-74.0590689,Exótica
+02010503000254,Falso pimiento,Schinus molle,Chapinero,2026-07-23,2026,4.6651817,-74.0590842,Exótica
+02010503000284,Caucho sabanero,Ficus soatensis,Chapinero,2025-05-22,2025,4.6649126,-74.0588592,Nativa
+02010504000216,"Liquidambar, estoraque",Liquidambar styraciflua,Chapinero,2025-05-08,2025,4.665964,-74.0574764,Exótica
+02010505000018,Acacia morada,Acacia baileyana,Chapinero,2025-04-02,2025,4.6681385,-74.0589579,Exótica
+02010505000019,Acacia morada,Acacia baileyana,Chapinero,2025-04-02,2025,4.6682071,-74.0589219,Exótica
+02010602000057,"Urapán, Fresno",Fraxinus chinensis,Chapinero,2026-07-30,2026,4.6683068,-74.0535661,Exótica
+02010603000189,Araucaria,Araucaria excelsa,Chapinero,2026-08-05,2026,4.664318,-74.053395,Exótica
+02010603000378,"Urapán, Fresno",Fraxinus chinensis,Chapinero,2024-11-08,2024,4.6675058,-74.0542521,Exótica
+02010603000428,Gualanday,Jacaranda mimosifolia,Chapinero,2026-02-18,2026,4.6651735,-74.0535684,Exótica
+02010603000457,Sauce lloron,Salix humboldtiana,Chapinero,2025-11-21,2025,4.6670947,-74.053695,Nativa
+02010603000510,"Acacia negra, gris",Acacia decurrens,Chapinero,2024-08-24,2024,4.6659996,-74.0533792,Exótica
+02010603000511,"Acacia negra, gris",Acacia decurrens,Chapinero,2024-08-24,2024,4.6659869,-74.0533625,Exótica
+02010604000124,"Urapán, Fresno",Fraxinus chinensis,Chapinero,2026-08-19,2026,4.6680487,-74.0543769,Exótica
+02010604000126,"Sangregao, drago, croto",Croton bogotanus,Chapinero,2025-03-31,2025,4.6686944,-74.054172,Nativa
+02010605000099,"Cerezo, capuli",Prunus serotina,Chapinero,2024-07-04,2024,4.6688471,-74.0585851,Exótica
+02010701000094,Alamo de lombardia,Populus tremuloides,Chapinero,2026-07-31,2026,4.6720494,-74.0590453,Exótica
+02010702000025,Falso pimiento,Schinus molle,Chapinero,2026-08-04,2026,4.671944,-74.0587397,Exótica
+02010702000242,Eucalipto común,Eucalyptus globulus,Chapinero,2025-02-25,2025,4.6723937,-74.056883,Exótica
+02010703000119,Eucalipto pomarroso,Corymbia ficifolia,Chapinero,2026-03-19,2026,4.6721984,-74.0555971,Exótica
+02010704000002,Falso pimiento,Schinus molle,Chapinero,2026-07-28,2026,4.6704615,-74.0556401,Exótica
+02010705000296,Carbonero rojo,Calliandra trinervia,Chapinero,2026-07-06,2026,4.6740535,-74.0559034,Nativa
+02010803000290,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Chapinero,2025-03-21,2025,4.6758394,-74.0540991,Nativa
+02010804000345,Acacia morada,Acacia baileyana,Chapinero,2026-08-11,2026,4.6754327,-74.0563844,Exótica
+02010804000389,Acacia morada,Acacia baileyana,Chapinero,2026-09-02,2026,4.6751848,-74.0558463,Exótica
+02010804000392,Falso pimiento,Schinus molle,Chapinero,2026-08-11,2026,4.675287,-74.056097,Exótica
+02010806000233,Falso pimiento,Schinus molle,Chapinero,2026-01-28,2026,4.6789502,-74.0545023,Exótica
+02010903000285,Pino candelabro,Pinus radiata,Chapinero,2025-04-01,2025,4.6843344,-74.0530075,Exótica
+02020101000284,"Acacia negra, gris",Acacia decurrens,Chapinero,2025-05-22,2025,4.6328562,-74.0609633,Exótica
+02020101000412,"Acacia negra, gris",Acacia decurrens,Chapinero,2025-04-07,2025,4.6324729,-74.0615587,Exótica
+02020101000428,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-06-25,2026,4.6327167,-74.0615511,Exótica
+02020101000429,Sauco,Sambucus nigra,Chapinero,2026-06-25,2026,4.6327099,-74.0615599,Exótica
+02020101000776,Sauco,Sambucus nigra,Chapinero,2025-04-02,2025,4.6297568,-74.0628253,Exótica
+02020102000024,Cucharo,Myrsine guianensis,Chapinero,2026-07-25,2026,4.6372282,-74.0624641,Nativa
+02020103000140,"Caucho de la india, caucho",Ficus elastica,Chapinero,2025-10-24,2025,4.6411653,-74.0605158,Exótica
+02020103000194,"Cerezo, capuli",Prunus serotina,Chapinero,2025-03-26,2025,4.6415758,-74.0609219,Exótica
+02020103000398,Caucho sabanero,Ficus soatensis,Chapinero,2026-07-24,2026,4.6391135,-74.0606359,Nativa
+02020103000404,"Cerezo, capuli",Prunus serotina,Chapinero,2025-04-02,2025,4.6391005,-74.0606346,Exótica
+02020104000206,"Urapán, Fresno",Fraxinus chinensis,Chapinero,2025-04-21,2025,4.6454236,-74.0593076,Exótica
+02020202000154,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-07-15,2026,4.6479303,-74.0573057,Exótica
+02020202000208,Falso pimiento,Schinus molle,Chapinero,2026-07-24,2026,4.6440927,-74.0577778,Exótica
+02020204000144,"Acacia negra, gris",Acacia decurrens,Chapinero,2026-07-24,2026,4.6490327,-74.053805,Exótica
+02020402000155,"Acacia negra, gris",Acacia decurrens,Chapinero,2026-08-04,2026,4.6555801,-74.0532875,Exótica
+02020403000241,Sauco,Sambucus nigra,Chapinero,2026-07-24,2026,4.6551903,-74.0493855,Exótica
+02020403000242,Sauco,Sambucus nigra,Chapinero,2026-07-24,2026,4.6551794,-74.0493912,Exótica
+02020403000243,Sauco,Sambucus nigra,Chapinero,2026-07-24,2026,4.6551651,-74.0493993,Exótica
+02020403001085,Sauco,Sambucus nigra,Chapinero,2024-10-22,2024,4.6565997,-74.0500995,Exótica
+02020403001173,Sauco,Sambucus nigra,Chapinero,2024-10-22,2024,4.6564263,-74.0500499,Exótica
+02020404000106,Sauco,Sambucus nigra,Chapinero,2024-10-22,2024,4.6566026,-74.0502808,Exótica
+02020404000263,Acacia de jardin,Acacia calamifolia,Chapinero,2026-07-24,2026,4.656413,-74.0512274,Exótica
+02020405000015,Acacia de jardin,Acacia calamifolia,Chapinero,2025-04-07,2025,4.6569282,-74.0536161,Exótica
+02020405000147,Eucalipto común,Eucalyptus globulus,Chapinero,2026-02-06,2026,4.6589392,-74.0519317,Exótica
+02020405000301,"Cerezo, capuli",Prunus serotina,Chapinero,2026-08-11,2026,4.6589083,-74.0515594,Exótica
+02020405000457,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-07-06,2026,4.6590305,-74.0520214,Exótica
+02020405000461,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-07-03,2026,4.6590048,-74.0520126,Exótica
+02020405000464,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-07-03,2026,4.658997,-74.0520129,Exótica
+02020405000465,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-07-06,2026,4.6589982,-74.0520006,Exótica
+02020501000146,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-03-22,2025,4.6606852,-74.0490429,Exótica
+02020501000323,Holly liso,Cotoneaster multiflorus,Chapinero,2026-08-04,2026,4.662369,-74.0485539,Exótica
+02020502000144,Acacia morada,Acacia baileyana,Chapinero,2026-02-27,2026,4.6625363,-74.0484595,Exótica
+02020502000220,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-02-14,2025,4.6627079,-74.0474835,Exótica
+02020502000509,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-01-23,2025,4.6647229,-74.0462648,Exótica
+02020502000510,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-01-23,2025,4.6647279,-74.0462604,Exótica
+02020504000157,"Acacia negra, gris",Acacia decurrens,Chapinero,2024-09-24,2024,4.6664081,-74.0466144,Exótica
+02020504000399,Holly liso,Cotoneaster multiflorus,Chapinero,2026-08-11,2026,4.6693576,-74.0467719,Exótica
+02020504001119,Sauce lloron,Salix humboldtiana,Chapinero,2025-04-26,2025,4.669832,-74.0486886,Nativa
+02020601000248,Eucalipto pomarroso,Corymbia ficifolia,Chapinero,2026-09-03,2026,4.6683324,-74.0510321,Exótica
+02020602000136,Acacia japonesa,Acacia melanoxylon,Chapinero,2024-09-18,2024,4.6703463,-74.0527145,Exótica
+02020602000281,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-09-08,2026,4.669963,-74.050865,Exótica
+02020602000309,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-09-08,2026,4.6700903,-74.0514829,Exótica
+02020602000311,"Urapán, Fresno",Fraxinus chinensis,Chapinero,2026-08-04,2026,4.6700792,-74.0514016,Exótica
+02020602000318,Eucalipto pomarroso,Corymbia ficifolia,Chapinero,2024-07-18,2024,4.6690121,-74.0507891,Exótica
+02020605000312,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Chapinero,2026-08-24,2026,4.6715746,-74.0501394,Nativa
+02020701000118,Falso pimiento,Schinus molle,Chapinero,2026-02-26,2026,4.6706887,-74.0487753,Exótica
+02020701000212,Acacia morada,Acacia baileyana,Chapinero,2025-05-14,2025,4.6708954,-74.0476664,Exótica
+02020701000242,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Chapinero,2025-04-12,2025,4.6708729,-74.0483917,Nativa
+02020701000363,Falso pimiento,Schinus molle,Chapinero,2026-02-26,2026,4.6706496,-74.0487059,Exótica
+02020702000069,Sietecueros real,Tibouchina lepidota,Chapinero,2026-07-29,2026,4.6717562,-74.0495451,Nativa
+02020702000097,Acacia morada,Acacia baileyana,Chapinero,2026-07-29,2026,4.6717349,-74.0496377,Exótica
+02020702000173,Pino australiano,Casuarina equisetifolia,Chapinero,2026-09-01,2026,4.6717453,-74.0498866,Exótica
+02020702000212,Magnolio,Magnolia grandiflora,Chapinero,2025-04-29,2025,4.6730458,-74.0505853,Exótica
+02020801000025,"Cerezo, capuli",Prunus serotina,Chapinero,2026-03-06,2026,4.6712828,-74.0442294,Exótica
+02020801000040,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-03-06,2026,4.6713402,-74.0442748,Exótica
+02020801000041,"Acacia negra, gris",Acacia decurrens,Chapinero,2026-03-06,2026,4.6713287,-74.044283,Exótica
+02020801000073,Alcaparro enano,Senna multiglandulosa,Chapinero,2026-03-06,2026,4.6710208,-74.0443308,Nativa
+02020801000123,Eucalipto común,Eucalyptus globulus,Chapinero,2026-03-06,2026,4.67041,-74.0444902,Exótica
+02020801000145,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-03-06,2026,4.6705608,-74.0445633,Exótica
+02020802000044,Acacia,Acacia spp.,Chapinero,2024-06-17,2024,4.670853,-74.0463266,Exótica
+02020802000114,Falso pimiento,Schinus molle,Chapinero,2026-02-27,2026,4.6714922,-74.0457608,Exótica
+02020802000118,Falso pimiento,Schinus molle,Chapinero,2025-04-03,2025,4.6713922,-74.0455707,Exótica
+02020802000165,Acacia,Acacia spp.,Chapinero,2026-02-03,2026,4.6697203,-74.0454041,Exótica
+02020802000166,Eucalipto común,Eucalyptus globulus,Chapinero,2026-02-03,2026,4.6697413,-74.0454414,Exótica
+02020802000172,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-02-06,2026,4.6698418,-74.0456213,Exótica
+02020802000174,Pino candelabro,Pinus radiata,Chapinero,2026-02-02,2026,4.6699187,-74.0457776,Exótica
+02020802000309,Pino candelabro,Pinus radiata,Chapinero,2025-02-10,2025,4.671799,-74.0450942,Exótica
+02020802000315,Sauco,Sambucus nigra,Chapinero,2026-02-26,2026,4.6718498,-74.0450446,Exótica
+02020804000024,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Chapinero,2026-03-10,2026,4.6753235,-74.044003,Nativa
+02020804000331,"Cerezo, capuli",Prunus serotina,Chapinero,2026-02-27,2026,4.6748638,-74.0440492,Exótica
+02020804000493,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-08-13,2026,4.6733394,-74.0447932,Exótica
+02020804000581,"Aliso, fresno, chaquiro",Alnus acuminata,Chapinero,2026-02-27,2026,4.6748304,-74.0425398,Nativa
+02020901000128,"Acacia negra, gris",Acacia decurrens,Chapinero,2026-02-27,2026,4.6738668,-74.0468165,Exótica
+02020905000147,"Liquidambar, estoraque",Liquidambar styraciflua,Chapinero,2025-02-14,2025,4.6797004,-74.0491075,Exótica
+02020905000148,"Liquidambar, estoraque",Liquidambar styraciflua,Chapinero,2025-02-07,2025,4.6797528,-74.0491983,Exótica
+02020905000228,"Schefflera, Pategallina hojipequeña",Schefflera monticola,Chapinero,2023-08-30,2023,4.6798329,-74.0464117,Exótica
+02020905000229,Cipres italiano,Cupressus sempervirens,Chapinero,2023-08-30,2023,4.6798429,-74.0464321,Exótica
+02020905000230,Caucho benjamin,Ficus benjamina,Chapinero,2023-08-30,2023,4.6798532,-74.0464535,Exótica
+02020905000231,"Schefflera, Yuco blanco",Schefflera bogotensis,Chapinero,2023-08-30,2023,4.6798579,-74.0464626,Nativa
+02020905000351,Eucalipto plateado,Eucalyptus cinerea,Chapinero,2024-08-08,2024,4.6807038,-74.0480842,Exótica
+02020906000370,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-11-25,2025,4.6827222,-74.0512827,Exótica
+02021001000042,Sauce lloron,Salix humboldtiana,Chapinero,2025-01-10,2025,4.6765073,-74.0415628,Nativa
+02021001000044,Sauce lloron,Salix humboldtiana,Chapinero,2025-01-10,2025,4.6765523,-74.0415811,Nativa
+02021001000045,Sauce lloron,Salix humboldtiana,Chapinero,2025-01-10,2025,4.6765737,-74.0416249,Nativa
+02021001000171,"Liquidambar, estoraque",Liquidambar styraciflua,Chapinero,2024-07-15,2024,4.675795,-74.0433052,Exótica
+02021001000289,Acacia morada,Acacia baileyana,Chapinero,2026-07-21,2026,4.6750129,-74.0412714,Exótica
+02021001000304,Acacia morada,Acacia baileyana,Chapinero,2026-07-21,2026,4.6750432,-74.0412296,Exótica
+02021001000340,Cucharo,Myrsine guianensis,Chapinero,2026-07-21,2026,4.6752295,-74.0410353,Nativa
+02021001000341,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-07-21,2026,4.6752275,-74.0410022,Exótica
+02021001000499,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-08-28,2026,4.6757246,-74.0407084,Exótica
+02021001000673,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-08-28,2026,4.6765303,-74.0404968,Exótica
+02021001000925,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-08-31,2026,4.6782241,-74.0400592,Exótica
+02021001000959,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-08-31,2026,4.6782545,-74.0400243,Exótica
+02021002000001,Sauce lloron,Salix humboldtiana,Chapinero,2024-08-14,2024,4.6764826,-74.0412549,Nativa
+02021002000002,Sauce lloron,Salix humboldtiana,Chapinero,2024-08-14,2024,4.6764742,-74.0412378,Nativa
+02021002000003,Sauce lloron,Salix humboldtiana,Chapinero,2024-08-14,2024,4.6764284,-74.0410708,Nativa
+02021002000005,Sauce lloron,Salix humboldtiana,Chapinero,2024-08-14,2024,4.6764492,-74.0410608,Nativa
+02021002000024,Sauce lloron,Salix humboldtiana,Chapinero,2024-08-14,2024,4.6764652,-74.0412211,Nativa
+02021002000025,Sauce lloron,Salix humboldtiana,Chapinero,2024-08-14,2024,4.6764561,-74.041203,Nativa
+02021002000030,Sauce lloron,Salix humboldtiana,Chapinero,2024-08-14,2024,4.6764209,-74.0411333,Nativa
+02021002000040,"Cerezo, capuli",Prunus serotina,Chapinero,2026-08-04,2026,4.6786039,-74.0406889,Exótica
+02021002000106,Sauce lloron,Salix humboldtiana,Chapinero,2026-08-13,2026,4.679318,-74.041941,Nativa
+02021002000107,Sauce lloron,Salix humboldtiana,Chapinero,2026-08-13,2026,4.6792913,-74.0418851,Nativa
+02021002000115,"Urapán, Fresno",Fraxinus chinensis,Chapinero,2024-07-18,2024,4.6776212,-74.0412375,Exótica
+02021002000123,Sauce lloron,Salix humboldtiana,Chapinero,2026-09-04,2026,4.6792025,-74.0418664,Nativa
+02021002000128,"Urapán, Fresno",Fraxinus chinensis,Chapinero,2024-07-18,2024,4.6776974,-74.0414215,Exótica
+02021002000129,"Cerezo, capuli",Prunus serotina,Chapinero,2026-08-04,2026,4.6777348,-74.041729,Exótica
+02021002000211,Acacia morada,Acacia baileyana,Chapinero,2026-08-13,2026,4.6772013,-74.0425538,Exótica
+02021002000254,"Acacia negra, gris",Acacia decurrens,Chapinero,2025-02-25,2025,4.6776039,-74.0418048,Exótica
+02021004000350,Sauce lloron,Salix humboldtiana,Chapinero,2025-03-24,2025,4.6810873,-74.0467365,Nativa
+02021005000244,Pino candelabro,Pinus radiata,Chapinero,2024-07-30,2024,4.6811807,-74.0430007,Exótica
+02021005000266,"Acacia negra, gris",Acacia decurrens,Chapinero,2026-07-14,2026,4.6799363,-74.0402756,Exótica
+02021005000351,Acacia morada,Acacia baileyana,Chapinero,2024-08-05,2024,4.679704,-74.0398409,Exótica
+02021005000352,Acacia morada,Acacia baileyana,Chapinero,2024-08-05,2024,4.6797155,-74.039859,Exótica
+02021005000353,Acacia morada,Acacia baileyana,Chapinero,2024-08-05,2024,4.6798116,-74.040038,Exótica
+02021005000356,Acacia morada,Acacia baileyana,Chapinero,2026-07-14,2026,4.6799264,-74.0402545,Exótica
+02021102000495,Aguacate,Persea americana,Chapinero,2025-05-05,2025,4.6403754,-74.057861,Exótica
+02021102001141,Acacia japonesa,Acacia melanoxylon,Chapinero,2026-03-03,2026,4.63884,-74.0586942,Exótica
+02021102001708,Acacia morada,Acacia baileyana,Chapinero,2025-05-05,2025,4.6422462,-74.0569818,Exótica
+02021102001709,Acacia morada,Acacia baileyana,Chapinero,2025-05-05,2025,4.6422759,-74.0569773,Exótica
+02021102001711,Acacia morada,Acacia baileyana,Chapinero,2025-05-05,2025,4.6423315,-74.0569863,Exótica
+02021103000429,Guayacan de Manizales,Lafoensia acuminata,Chapinero,2025-01-09,2025,4.656127,-74.0475616,Nativa
+02021103000433,Guayacan de Manizales,Lafoensia acuminata,Chapinero,2025-01-09,2025,4.6560439,-74.0476032,Nativa
+02021103000444,Guayacan de Manizales,Lafoensia acuminata,Chapinero,2025-01-09,2025,4.6556974,-74.0477848,Nativa
+02021104001064,NN,NN,Chapinero,2025-02-25,2025,4.6649008,-74.0455507,Sin clasificar
+02021104001065,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-01-23,2025,4.6647049,-74.0462693,Exótica
+02021104001066,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-01-23,2025,4.6647089,-74.0462738,Exótica
+02021104001067,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-01-23,2025,4.6647143,-74.0462693,Exótica
+02021104001068,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Chapinero,2025-01-23,2025,4.664719,-74.0462648,Exótica
+12010103000253,Caucho sabanero,Ficus soatensis,Barrios Unidos,2025-01-09,2025,4.6628894,-74.0877922,Nativa
+12010203000018,Pino pátula,Pinus patula,Barrios Unidos,2026-06-25,2026,4.6658907,-74.0880266,Exótica
+12010203000020,Pino pátula,Pinus patula,Barrios Unidos,2026-06-25,2026,4.6659546,-74.0880369,Exótica
+12010204000003,Acacia morada,Acacia baileyana,Barrios Unidos,2025-02-17,2025,4.6692262,-74.0850016,Exótica
+12010401000079,Eugenia,Syzygium australe,Barrios Unidos,2026-01-09,2026,4.6706482,-74.082976,Exótica
+12010403000127,"Acacia negra, gris",Acacia decurrens,Barrios Unidos,2026-06-24,2026,4.6661103,-74.0830434,Exótica
+12010501000328,Sauce lloron,Salix humboldtiana,Barrios Unidos,2025-12-11,2025,4.6735899,-74.0852082,Nativa
+12010501000329,Sauce lloron,Salix humboldtiana,Barrios Unidos,2025-12-11,2025,4.6736338,-74.0851786,Nativa
+12010506000060,Guayacan de Manizales,Lafoensia acuminata,Barrios Unidos,2025-04-03,2025,4.6814783,-74.0849568,Nativa
+12010506000082,"Liquidambar, estoraque",Liquidambar styraciflua,Barrios Unidos,2026-06-24,2026,4.6813548,-74.0838542,Exótica
+12010601000053,Acacia japonesa,Acacia melanoxylon,Barrios Unidos,2024-05-09,2024,4.6814603,-74.0785301,Exótica
+12010601000063,Acacia morada,Acacia baileyana,Barrios Unidos,2025-03-31,2025,4.6784528,-74.0808298,Exótica
+12010601000226,"Liquidambar, estoraque",Liquidambar styraciflua,Barrios Unidos,2024-04-14,2024,4.6782267,-74.0824863,Exótica
+12010602000008,Caucho benjamin,Ficus benjamina,Barrios Unidos,2026-03-06,2026,4.6721735,-74.0779383,Exótica
+12010701000081,Eugenia,Syzygium australe,Barrios Unidos,2025-10-31,2025,4.6786316,-74.0749176,Exótica
+12010801000154,Sauce lloron,Salix humboldtiana,Barrios Unidos,2024-10-14,2024,4.6885186,-74.0721685,Nativa
+12010801000179,Guayacan de Manizales,Lafoensia acuminata,Barrios Unidos,2025-03-31,2025,4.6883312,-74.0714865,Nativa
+12010801000284,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Barrios Unidos,2026-06-24,2026,4.6872336,-74.0718882,Exótica
+12010803000108,Eugenia,Syzygium australe,Barrios Unidos,2026-02-13,2026,4.6799869,-74.0652234,Exótica
+12010803000139,Eugenia,Syzygium australe,Barrios Unidos,2026-02-13,2026,4.6813413,-74.0644057,Exótica
+12010803000229,"Palma yuca, palmiche",Yucca gigantea,Barrios Unidos,2026-08-10,2026,4.6839639,-74.0619133,Exótica
+12010803000247,Sangregado,Croton magdalenensis,Barrios Unidos,2026-02-13,2026,4.685522,-74.0636766,Nativa
+12010803000272,Sangregado,Croton magdalenensis,Barrios Unidos,2026-02-13,2026,4.6825932,-74.063234,Nativa
+12010803000273,"Sangregao, drago, croto",Croton bogotanus,Barrios Unidos,2026-02-13,2026,4.682496,-74.0632866,Nativa
+12010803000381,Eugenia,Syzygium australe,Barrios Unidos,2026-02-13,2026,4.683417,-74.062985,Exótica
+12010803000432,"Sangregao, drago, croto",Croton bogotanus,Barrios Unidos,2026-02-13,2026,4.6817918,-74.0637149,Nativa
+12010901000103,"Urapán, Fresno",Fraxinus chinensis,Barrios Unidos,2026-08-10,2026,4.6855668,-74.0602817,Exótica
+12010902000218,Roble,Quercus humboldtii,Barrios Unidos,2026-02-19,2026,4.686746,-74.057764,Nativa
+12020102000406,Pino candelabro,Pinus radiata,Barrios Unidos,2026-06-26,2026,4.6562317,-74.0809571,Exótica
+12020102000594,Pino candelabro,Pinus radiata,Barrios Unidos,2024-06-28,2024,4.6530035,-74.0811865,Exótica
+12020104000018,Acacia japonesa,Acacia melanoxylon,Barrios Unidos,2024-06-21,2024,4.6536138,-74.0823761,Exótica
+12020105000159,Pino pátula,Pinus patula,Barrios Unidos,2024-10-25,2024,4.6525147,-74.0754395,Exótica
+12020105000175,Caucho benjamin,Ficus benjamina,Barrios Unidos,2024-10-25,2024,4.6524331,-74.0753269,Exótica
+12020106000145,Falso pimiento,Schinus molle,Barrios Unidos,2026-02-23,2026,4.6552227,-74.0777196,Exótica
+12020106000151,Falso pimiento,Schinus molle,Barrios Unidos,2026-02-23,2026,4.6550663,-74.0777364,Exótica
+12020106000225,Aguacate,Persea americana,Barrios Unidos,2026-02-25,2026,4.6542025,-74.074933,Exótica
+12020203000100,Chirimoyo,Annona cherimola,Barrios Unidos,2025-01-09,2025,4.6547046,-74.0657678,Exótica
+12020203000101,Aguacate,Persea americana,Barrios Unidos,2025-01-09,2025,4.6546874,-74.0657609,Exótica
+12020203000102,Aguacate,Persea americana,Barrios Unidos,2025-01-09,2025,4.6546858,-74.0657634,Exótica
+12020203000103,Durazno comun,Prunus persica,Barrios Unidos,2025-01-09,2025,4.6546983,-74.0657636,Exótica
+12020203000347,"Liquidambar, estoraque",Liquidambar styraciflua,Barrios Unidos,2026-02-25,2026,4.6509618,-74.0646002,Exótica
+12020204000029,Acacia morada,Acacia baileyana,Barrios Unidos,2026-02-13,2026,4.6622451,-74.0703316,Exótica
+12020204000096,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Barrios Unidos,2026-09-04,2026,4.6619559,-74.0691237,Exótica
+12020204000244,"Cedro, cedro andino, cedro clavel",Cedrela montana,Barrios Unidos,2024-08-29,2024,4.6590666,-74.0726584,Nativa
+12020205000080,Acacia japonesa,Acacia melanoxylon,Barrios Unidos,2026-02-12,2026,4.6617743,-74.0681206,Exótica
+12020205000159,Holly liso,Cotoneaster multiflorus,Barrios Unidos,2026-02-16,2026,4.6643487,-74.0695372,Exótica
+12020301000080,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Barrios Unidos,2026-02-16,2026,4.6644324,-74.0709204,Exótica
+12020301000194,Sauco,Sambucus nigra,Barrios Unidos,2026-02-16,2026,4.6649669,-74.071487,Exótica
+12020301000334,Cajeto,Citharexylum montanum,Barrios Unidos,2026-02-20,2026,4.6657785,-74.0746159,Nativa
+12020302000013,Falso pimiento,Schinus molle,Barrios Unidos,2026-02-20,2026,4.6614639,-74.0763788,Exótica
+12020302000342,Eugenia,Syzygium australe,Barrios Unidos,2024-10-14,2024,4.6602046,-74.0803053,Exótica
+12020305000115,Araucaria,Araucaria excelsa,Barrios Unidos,2025-05-22,2025,4.6646865,-74.0832519,Exótica
+12020401000104,"Cerezo, capuli",Prunus serotina,Barrios Unidos,2026-02-25,2026,4.6710435,-74.0668493,Exótica
+12020401000216,Eugenia,Syzygium australe,Barrios Unidos,2026-02-16,2026,4.6683523,-74.0692316,Exótica
+12020401000240,Acacia japonesa,Acacia melanoxylon,Barrios Unidos,2026-06-24,2026,4.6699424,-74.0701127,Exótica
+12020401000264,Sauco,Sambucus nigra,Barrios Unidos,2026-06-23,2026,4.6692923,-74.0705127,Exótica
+12020401000397,Durazno comun,Prunus persica,Barrios Unidos,2026-02-11,2026,4.6734641,-74.0645003,Exótica
+12020401000519,Pino pátula,Pinus patula,Barrios Unidos,2026-02-13,2026,4.6688429,-74.07159,Exótica
+12020404000030,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Barrios Unidos,2025-04-02,2025,4.6762361,-74.0609185,Exótica
+12020404000416,Acacia,Acacia spp.,Barrios Unidos,2026-02-11,2026,4.6760559,-74.0627332,Exótica
+12020501000007,Falso pimiento,Schinus molle,Barrios Unidos,2026-02-26,2026,4.659596,-74.0635709,Exótica
+12020501000041,"Urapán, Fresno",Fraxinus chinensis,Barrios Unidos,2026-07-28,2026,4.6629402,-74.0670121,Exótica
+12020501000087,Guayacan de Manizales,Lafoensia acuminata,Barrios Unidos,2026-02-23,2026,4.6641312,-74.0651388,Nativa
+12020502000003,Sauco,Sambucus nigra,Barrios Unidos,2026-06-24,2026,4.6637705,-74.0623923,Exótica
+12020503000311,"Urapán, Fresno",Fraxinus chinensis,Barrios Unidos,2026-07-07,2026,4.6699591,-74.0602466,Exótica
+12020504000009,Pino pátula,Pinus patula,Barrios Unidos,2024-12-18,2024,4.6714068,-74.0609804,Exótica
+12020601000263,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Barrios Unidos,2026-02-11,2026,4.6759484,-74.0607804,Exótica
+12020701000302,"Sangregao, drago, croto",Croton bogotanus,Barrios Unidos,2026-02-13,2026,4.6783837,-74.0659767,Nativa
+12020702000027,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Barrios Unidos,2025-01-09,2025,4.6790894,-74.0633439,Nativa
+12020702000034,"Acacia negra, gris",Acacia decurrens,Barrios Unidos,2025-01-09,2025,4.6790516,-74.0628532,Exótica
+12020702000046,Caucho sabanero,Ficus soatensis,Barrios Unidos,2025-01-09,2025,4.6792903,-74.0640677,Nativa
+12020703000038,Sauce lloron,Salix humboldtiana,Barrios Unidos,2025-03-31,2025,4.6795148,-74.0593555,Nativa
+12020703000039,Sauce lloron,Salix humboldtiana,Barrios Unidos,2025-03-31,2025,4.6794774,-74.0593621,Nativa
+12020703000180,Sauce lloron,Salix humboldtiana,Barrios Unidos,2026-02-18,2026,4.681074,-74.0618398,Nativa
+12020703000182,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Barrios Unidos,2026-07-09,2026,4.6817386,-74.0618261,Nativa
+12020703000183,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Barrios Unidos,2026-07-09,2026,4.6817541,-74.061823,Nativa
+12020703000201,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Barrios Unidos,2024-07-16,2024,4.6808046,-74.0636119,Nativa
+12020703000273,Eugenia,Syzygium australe,Barrios Unidos,2026-02-18,2026,4.6797672,-74.0615899,Exótica
+12020704000325,Araucaria,Araucaria excelsa,Barrios Unidos,2026-02-18,2026,4.6824929,-74.062581,Exótica
+12020704000326,Guayacan de Manizales,Lafoensia acuminata,Barrios Unidos,2026-02-17,2026,4.6824778,-74.0625484,Nativa
+12020704000339,Sauco,Sambucus nigra,Barrios Unidos,2026-02-17,2026,4.6824553,-74.0624826,Exótica
+12020704000340,Sauco,Sambucus nigra,Barrios Unidos,2026-02-17,2026,4.6824517,-74.0624419,Exótica
+13010101000431,Acacia morada,Acacia baileyana,Teusaquillo,2024-04-04,2024,4.6436601,-74.1056851,Exótica
+13010102000092,Acacia morada,Acacia baileyana,Teusaquillo,2024-09-26,2024,4.6471012,-74.1080608,Exótica
+13010202000003,Caucho sabanero,Ficus soatensis,Teusaquillo,2025-02-06,2025,4.6459781,-74.1037758,Nativa
+13010202000178,Caucho sabanero,Ficus soatensis,Teusaquillo,2025-09-17,2025,4.6444728,-74.1060129,Nativa
+13010204000052,Acacia,Acacia spp.,Teusaquillo,2025-02-06,2025,4.6459733,-74.1035961,Exótica
+13010204000172,Caucho sabanero,Ficus soatensis,Teusaquillo,2025-09-17,2025,4.6453744,-74.1020454,Nativa
+13010204000920,Caucho sabanero,Ficus soatensis,Teusaquillo,2025-09-17,2025,4.6458118,-74.1019216,Nativa
+13010204000922,Caucho sabanero,Ficus soatensis,Teusaquillo,2025-09-17,2025,4.645678,-74.1018862,Nativa
+13010301000182,"Acacia negra, gris",Acacia decurrens,Teusaquillo,2025-03-28,2025,4.6443749,-74.1032924,Exótica
+13010301000183,"Acacia negra, gris",Acacia decurrens,Teusaquillo,2025-03-28,2025,4.6443726,-74.1032329,Exótica
+13010301000411,Amarrabollo,Meriania nobilis,Teusaquillo,2025-06-25,2025,4.6437759,-74.1042427,Nativa
+13010405000181,Roble,Quercus humboldtii,Teusaquillo,2025-03-28,2025,4.6426572,-74.0961445,Nativa
+13010504000053,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Teusaquillo,2025-01-09,2025,4.6543846,-74.100533,Nativa
+13010504000093,Pino pátula,Pinus patula,Teusaquillo,2026-09-08,2026,4.6549926,-74.101576,Exótica
+13010505000001,Guayacan de Manizales,Lafoensia acuminata,Teusaquillo,2024-07-10,2024,4.6566139,-74.1000828,Nativa
+13010505000029,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-02-05,2026,4.6558318,-74.0992072,Nativa
+13010505000041,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6564504,-74.0997473,Exótica
+13010505000043,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6562098,-74.0994077,Exótica
+13010602000007,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.654463,-74.0969241,Exótica
+13010602000029,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6543065,-74.0966988,Exótica
+13010602000030,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6542584,-74.0966293,Exótica
+13010602000031,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6542236,-74.0965787,Exótica
+13010602000034,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6540956,-74.0963955,Exótica
+13010602000037,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6539396,-74.0961769,Exótica
+13010602000041,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6537196,-74.0958677,Exótica
+13010602000048,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.653355,-74.0953434,Exótica
+13010602000050,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-03-19,2026,4.6532493,-74.095192,Exótica
+13010602000100,Pino candelabro,Pinus radiata,Teusaquillo,2026-09-02,2026,4.6510919,-74.1003867,Exótica
+13010602000101,Pino candelabro,Pinus radiata,Teusaquillo,2026-09-02,2026,4.6511714,-74.100331,Exótica
+13010602000103,"Acacia baracatinga, acacia sabanera, acacia nigra",Paraserianthes lophantha,Teusaquillo,2024-11-22,2024,4.6514391,-74.1001483,Exótica
+13010602000105,Pino pátula,Pinus patula,Teusaquillo,2024-11-22,2024,4.6515579,-74.1000742,Exótica
+13010602000106,Sauce lloron,Salix humboldtiana,Teusaquillo,2024-11-22,2024,4.6516167,-74.1000297,Nativa
+13010604000038,Nispero,Eriobotrya japonica,Teusaquillo,2026-03-10,2026,4.6489778,-74.0946404,Exótica
+13010604000090,Amarrabollo,Meriania nobilis,Teusaquillo,2026-03-10,2026,4.6491728,-74.095033,Nativa
+13010604000091,Amarrabollo,Meriania nobilis,Teusaquillo,2026-03-10,2026,4.6489939,-74.0949111,Nativa
+13010604000182,Amarrabollo,Meriania nobilis,Teusaquillo,2026-03-10,2026,4.6496334,-74.0953433,Nativa
+13010605000064,"Nogal, cedro nogal, cedro negro",Juglans neotropica,Teusaquillo,2026-09-08,2026,4.6500187,-74.0939198,Nativa
+13010701000024,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Teusaquillo,2026-09-03,2026,4.6473796,-74.0963992,Exótica
+13010702000206,Eucalipto pomarroso,Corymbia ficifolia,Teusaquillo,2026-07-27,2026,4.6444513,-74.0941211,Exótica
+13010703000344,Amarrabollo,Meriania nobilis,Teusaquillo,2026-03-10,2026,4.6468496,-74.0932332,Nativa
+13010705000073,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-09-10,2026,4.6505007,-74.0936884,Exótica
+13010705000079,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-09-10,2026,4.650437,-74.0937862,Exótica
+13010705000154,"Acacia negra, gris",Acacia decurrens,Teusaquillo,2026-09-10,2026,4.650354,-74.0934865,Exótica
+13010705000276,Acacia morada,Acacia baileyana,Teusaquillo,2026-09-10,2026,4.6498494,-74.0932215,Exótica
+13010706000058,Magnolio,Magnolia grandiflora,Teusaquillo,2026-07-27,2026,4.6460664,-74.0972847,Exótica
+13010801000143,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Teusaquillo,2026-08-04,2026,4.6409548,-74.0937206,Nativa
+13010902000104,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Teusaquillo,2025-02-20,2025,4.6474846,-74.0915028,Nativa
+13010903000224,"Sangregao, drago, croto",Croton bogotanus,Teusaquillo,2026-09-07,2026,4.6470302,-74.0905899,Nativa
+13010904000285,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Teusaquillo,2026-09-07,2026,4.6469482,-74.089591,Exótica
+13010904000365,Pino,Pinus pinaster,Teusaquillo,2026-09-07,2026,4.6469792,-74.0898906,Exótica
+13010904000373,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Teusaquillo,2026-09-10,2026,4.6467297,-74.0902446,Nativa
+13010904000393,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Teusaquillo,2026-09-07,2026,4.6471031,-74.0898192,Exótica
+13010904000450,"Cerezo, capuli",Prunus serotina,Teusaquillo,2026-09-07,2026,4.6457035,-74.0902646,Exótica
+13010904000542,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-09-07,2026,4.6464858,-74.0889285,Exótica
+13010904000544,Roble,Quercus humboldtii,Teusaquillo,2026-09-07,2026,4.6458793,-74.0904339,Nativa
+13011003000404,Pajarito,Crotalaria agatiflora,Teusaquillo,2026-01-28,2026,4.6509141,-74.0916301,Exótica
+13011203000160,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-03-11,2026,4.648881,-74.0861006,Nativa
+13011205000091,Aguacate,Persea americana,Teusaquillo,2026-03-11,2026,4.6521709,-74.0863832,Exótica
+13011206000242,Sauco,Sambucus nigra,Teusaquillo,2026-03-10,2026,4.6525144,-74.0843173,Exótica
+13011303000021,Caucho sabanero,Ficus soatensis,Teusaquillo,2025-01-09,2025,4.6509955,-74.08866,Nativa
+13011305000403,Caucho benjamin,Ficus benjamina,Teusaquillo,2026-07-07,2026,4.6536226,-74.0878863,Exótica
+13011305000519,"Urapán, Fresno",Fraxinus chinensis,Teusaquillo,2026-07-02,2026,4.6525489,-74.086354,Exótica
+13011401000422,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2024-08-01,2024,4.6564406,-74.0898602,Exótica
+13011405000650,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Teusaquillo,2025-11-21,2025,4.6619012,-74.0911654,Exótica
+13011502000022,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2025-01-24,2025,4.6538068,-74.0931898,Exótica
+13011502000193,"Acacia negra, gris",Acacia decurrens,Teusaquillo,2026-03-16,2026,4.6575113,-74.094379,Exótica
+13011502000204,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-03-16,2026,4.6576233,-74.0941761,Exótica
+13011502000262,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-03-16,2026,4.6580764,-74.0940539,Exótica
+13011502000281,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-03-17,2026,4.658215,-74.0940315,Nativa
+13011502000297,"Aliso, fresno, chaquiro",Alnus acuminata,Teusaquillo,2026-03-17,2026,4.6584265,-74.0940815,Nativa
+13011502000301,"Acacia negra, gris",Acacia decurrens,Teusaquillo,2026-03-17,2026,4.6584769,-74.0939728,Exótica
+13011502000308,"Aliso, fresno, chaquiro",Alnus acuminata,Teusaquillo,2026-03-17,2026,4.6588396,-74.0939621,Nativa
+13011502000381,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-03-16,2026,4.6571528,-74.0941619,Nativa
+13011502000383,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-03-17,2026,4.6575464,-74.0941266,Nativa
+13011502000384,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-03-17,2026,4.6576507,-74.0941206,Nativa
+13011502000389,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-03-17,2026,4.6584382,-74.0939023,Nativa
+13011502000401,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-03-16,2026,4.657252,-74.0941571,Nativa
+13011601000096,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-03-17,2026,4.6580126,-74.0938709,Exótica
+13011601000153,"Aliso, fresno, chaquiro",Alnus acuminata,Teusaquillo,2026-03-17,2026,4.6580652,-74.093843,Nativa
+13011602000069,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2024-08-30,2024,4.6597824,-74.0925824,Exótica
+13011602000312,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-08-06,2026,4.6602732,-74.0926121,Exótica
+13012001000042,"Liquidambar, estoraque",Liquidambar styraciflua,Teusaquillo,2026-07-02,2026,4.6536557,-74.0907346,Exótica
+13012001000158,Alcaparro doble,Senna viarum,Teusaquillo,2026-07-02,2026,4.6543157,-74.0894999,Nativa
+13012001001187,Caucho sabanero,Ficus soatensis,Teusaquillo,2026-07-02,2026,4.6544201,-74.0905117,Nativa
+13020104000047,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-07-27,2026,4.6325444,-74.092011,Exótica
+13020104000050,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2026-07-25,2026,4.6323451,-74.0919006,Exótica
+13020203000049,Alcaparro doble,Senna viarum,Teusaquillo,2026-01-22,2026,4.6329581,-74.0879863,Nativa
+13020203000050,Acacia morada,Acacia baileyana,Teusaquillo,2026-01-22,2026,4.633031,-74.0879575,Exótica
+13020203000154,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Teusaquillo,2026-07-27,2026,4.6324191,-74.0882231,Nativa
+13020301000154,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-07-27,2026,4.6268145,-74.0855945,Nativa
+13020301000156,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-07-27,2026,4.6268329,-74.0856174,Nativa
+13020305000085,"Acacia negra, gris",Acacia decurrens,Teusaquillo,2026-08-06,2026,4.6274297,-74.0799348,Exótica
+13020305000087,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-07-03,2026,4.6274365,-74.0800604,Nativa
+13020402000093,Pino candelabro,Pinus radiata,Teusaquillo,2026-03-17,2026,4.6262981,-74.0797854,Exótica
+13020402000094,Pino candelabro,Pinus radiata,Teusaquillo,2026-03-13,2026,4.6263177,-74.0799335,Exótica
+13020404000072,Sauco,Sambucus nigra,Teusaquillo,2026-03-13,2026,4.6266709,-74.0763061,Exótica
+13020502000046,Falso pimiento,Schinus molle,Teusaquillo,2026-07-03,2026,4.6172335,-74.0733535,Exótica
+13020502000079,Caucho sabanero,Ficus soatensis,Teusaquillo,2026-07-03,2026,4.6173318,-74.0734301,Nativa
+13020502000210,"Cerezo, capuli",Prunus serotina,Teusaquillo,2026-02-11,2026,4.6198486,-74.0718077,Exótica
+13020503000064,Sauco,Sambucus nigra,Teusaquillo,2024-04-05,2024,4.6227892,-74.074653,Exótica
+13020503000116,Durazno comun,Prunus persica,Teusaquillo,2026-02-28,2026,4.6231157,-74.0738523,Exótica
+13020503000273,Pajarito,Crotalaria agatiflora,Teusaquillo,2024-04-05,2024,4.6228191,-74.074664,Exótica
+13020504000231,Sauco,Sambucus nigra,Teusaquillo,2024-04-17,2024,4.6249075,-74.071996,Exótica
+13020504000428,"Cerezo, capuli",Prunus serotina,Teusaquillo,2026-03-13,2026,4.6233712,-74.0714368,Exótica
+13020505000153,Holly liso,Cotoneaster multiflorus,Teusaquillo,2026-02-28,2026,4.6225119,-74.0704626,Exótica
+13020601000013,Acacia morada,Acacia baileyana,Teusaquillo,2024-08-20,2024,4.642851,-74.0865471,Exótica
+13020601000016,Acacia morada,Acacia baileyana,Teusaquillo,2024-08-20,2024,4.6429292,-74.0866321,Exótica
+13020602000038,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Teusaquillo,2026-08-04,2026,4.6420651,-74.0882398,Exótica
+13020604000784,Sauce lloron,Salix humboldtiana,Teusaquillo,2024-10-31,2024,4.6383488,-74.0796622,Nativa
+13020701000162,Pino hayuelo,Prumnopitys montana,Teusaquillo,2026-07-21,2026,4.6311508,-74.0780286,Nativa
+13020701000187,Falso pimiento,Schinus molle,Teusaquillo,2026-03-12,2026,4.6304277,-74.0773909,Exótica
+13020701000215,"Duraznillo, velitas",Abatia  parviflora,Teusaquillo,2026-03-02,2026,4.6321561,-74.0787862,Nativa
+13020701000366,"Sangregao, drago, croto",Croton bogotanus,Teusaquillo,2026-08-06,2026,4.6307645,-74.0749718,Nativa
+13020702000020,"Sangregao, drago, croto",Croton bogotanus,Teusaquillo,2026-08-06,2026,4.6327284,-74.0751146,Nativa
+13020702000031,"Sangregao, drago, croto",Croton bogotanus,Teusaquillo,2026-08-06,2026,4.6332635,-74.0752517,Nativa
+13020702000123,Hayuelo,Dodonaea viscosa,Teusaquillo,2026-03-02,2026,4.6324654,-74.0762084,Nativa
+13020703000076,Hayuelo,Dodonaea viscosa,Teusaquillo,2026-02-10,2026,4.6311511,-74.0742591,Nativa
+13020703000354,"Caucho de la india, caucho",Ficus elastica,Teusaquillo,2026-08-01,2026,4.6308128,-74.0738246,Exótica
+13020705000096,Caucho sabanero,Ficus soatensis,Teusaquillo,2026-07-02,2026,4.6303061,-74.070864,Nativa
+13020802000127,"Duraznillo, velitas",Abatia  parviflora,Teusaquillo,2026-02-07,2026,4.6277701,-74.0749088,Nativa
+13020803000233,Holly liso,Cotoneaster multiflorus,Teusaquillo,2026-03-13,2026,4.6291484,-74.0740622,Exótica
+13020804000039,Falso pimiento,Schinus molle,Teusaquillo,2026-03-02,2026,4.6289288,-74.0712252,Exótica
+13020805000021,Caucho benjamin,Ficus benjamina,Teusaquillo,2026-07-06,2026,4.6258264,-74.0703057,Exótica
+13020805000123,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Teusaquillo,2026-03-18,2026,4.6266497,-74.071131,Exótica
+13020805000398,Milflores,Ledenbergia seguierioides,Teusaquillo,2026-02-28,2026,4.6271627,-74.0706143,Nativa
+13020902000145,"Aliso, fresno, chaquiro",Alnus acuminata,Teusaquillo,2024-07-18,2024,4.6476629,-74.0851199,Nativa
+13020902000267,Guayacan de Manizales,Lafoensia acuminata,Teusaquillo,2024-07-02,2024,4.6470827,-74.0844734,Nativa
+13020902000277,Eucalipto pomarroso,Corymbia ficifolia,Teusaquillo,2024-07-17,2024,4.6478466,-74.0848567,Exótica
+13020903000233,Caucho,Ficus retusa,Teusaquillo,2025-05-21,2025,4.6501002,-74.0832775,Exótica
+13020904000125,"Urapán, Fresno",Fraxinus chinensis,Teusaquillo,2026-08-27,2026,4.6482349,-74.0826013,Exótica
+13020904000156,Sauce lloron,Salix humboldtiana,Teusaquillo,2026-07-21,2026,4.6494375,-74.0829468,Nativa
+13020905000032,Falso pimiento,Schinus molle,Teusaquillo,2026-07-21,2026,4.6523772,-74.0839214,Exótica
+13020905000044,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Teusaquillo,2026-07-21,2026,4.6526102,-74.0837555,Exótica
+13021001000139,"Palma yuca, palmiche",Yucca gigantea,Teusaquillo,2026-07-21,2026,4.6468186,-74.0812447,Exótica
+13021001000206,Alcaparro enano,Senna multiglandulosa,Teusaquillo,2026-03-12,2026,4.649054,-74.0811348,Nativa
+13021001000321,Alcaparro doble,Senna viarum,Teusaquillo,2026-07-02,2026,4.6486697,-74.0811696,Nativa
+13021002000045,Eugenia,Syzygium australe,Teusaquillo,2026-03-12,2026,4.6492049,-74.0801539,Exótica
+13021002000060,Feijoa,Acca sellowiana,Teusaquillo,2025-01-09,2025,4.6494788,-74.0809438,Exótica
+13021004000056,"Caucho de la india, caucho",Ficus elastica,Teusaquillo,2026-01-27,2026,4.6511094,-74.0829039,Exótica
+13021103000050,Araucaria,Araucaria excelsa,Teusaquillo,2026-09-03,2026,4.6465825,-74.0844374,Exótica
+13021201000004,Palma de datiles,Phoenix dactylifera,Teusaquillo,2026-07-02,2026,4.6445441,-74.0774362,Exótica
+13021201000005,Palma de datiles,Phoenix dactylifera,Teusaquillo,2026-07-02,2026,4.6445607,-74.0775976,Exótica
+13021201000008,Palma de datiles,Phoenix dactylifera,Teusaquillo,2026-07-02,2026,4.6445892,-74.0779477,Exótica
+13021201000055,Falso pimiento,Schinus molle,Teusaquillo,2024-07-09,2024,4.6452564,-74.0758593,Exótica
+13021201000066,Palma de datiles,Phoenix dactylifera,Teusaquillo,2026-07-02,2026,4.6454905,-74.0761909,Exótica
+13021201000080,Palma de datiles,Phoenix dactylifera,Teusaquillo,2026-07-02,2026,4.6452875,-74.0765956,Exótica
+13021202000072,Araucaria,Araucaria excelsa,Teusaquillo,2024-08-27,2024,4.6489793,-74.0751167,Exótica
+13021202000099,Calistemo lloron,Callistemon viminalis,Teusaquillo,2026-02-25,2026,4.6496788,-74.0751466,Exótica
+13021202000229,Sauco,Sambucus nigra,Teusaquillo,2025-01-20,2025,4.6493362,-74.07294,Exótica
+13021203000090,"Ciprés, Pino ciprés, Pino",Cupressus lusitanica,Teusaquillo,2026-03-03,2026,4.6471472,-74.0718108,Exótica
+13021205000019,Sauco,Sambucus nigra,Teusaquillo,2026-01-29,2026,4.6506536,-74.0749726,Exótica
+13021205000021,Sauco,Sambucus nigra,Teusaquillo,2026-01-29,2026,4.6506583,-74.0749503,Exótica
+13021205000022,"Chicala, chirlobirlo, flor amarillo",Tecoma stans,Teusaquillo,2026-01-29,2026,4.6506547,-74.074928,Nativa
+13021205000118,Calistemo lloron,Callistemon viminalis,Teusaquillo,2026-01-29,2026,4.6502234,-74.0736552,Exótica
+13021205000153,Acacia morada,Acacia baileyana,Teusaquillo,2024-08-02,2024,4.6500434,-74.0757436,Exótica
+13021206000243,Sauco,Sambucus nigra,Teusaquillo,2025-01-19,2025,4.6496968,-74.0725753,Exótica
+13021206000244,Sauco,Sambucus nigra,Teusaquillo,2025-01-19,2025,4.6496562,-74.0725843,Exótica
+13021206000386,"Caucho de la india, caucho",Ficus elastica,Teusaquillo,2026-02-25,2026,4.6500505,-74.0677396,Exótica
+13021206000387,Caucho benjamin,Ficus benjamina,Teusaquillo,2026-02-25,2026,4.6500488,-74.067775,Exótica
+13021301000090,Falso pimiento,Schinus molle,Teusaquillo,2024-10-24,2024,4.644364,-74.0679516,Exótica
+13021301000119,"Urapán, Fresno",Fraxinus chinensis,Teusaquillo,2024-05-07,2024,4.6440466,-74.0676691,Exótica
+13021301000253,Cayeno,Hibiscus rosa-sinensis,Teusaquillo,2026-02-10,2026,4.6422625,-74.0674982,Exótica
+13021302000153,Caballero de la noche,Cestrum spp.,Teusaquillo,2026-02-10,2026,4.6476448,-74.0693336,Nativa
+13021304000031,Falso pimiento,Schinus molle,Teusaquillo,2026-03-17,2026,4.6485266,-74.0695219,Exótica
+13021304000054,Caballero de la noche,Cestrum spp.,Teusaquillo,2025-04-10,2025,4.6481527,-74.0697961,Nativa
+13021305000029,Sietecueros real,Tibouchina lepidota,Teusaquillo,2026-02-10,2026,4.648614,-74.0685237,Nativa
+13021305000056,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-02-10,2026,4.6486127,-74.0687917,Exótica
+13021404000028,"Schefflera, Pategallina hojipequeña",Schefflera monticola,Teusaquillo,2026-02-26,2026,4.6437746,-74.074354,Exótica
+13021405000205,"Eucalipto de flor, eucalipto lavabotella",Callistemon citrinus,Teusaquillo,2026-02-25,2026,4.6438585,-74.0700102,Exótica
+13021501000038,"Jazmin del cabo, laurel huesito",Pittosporum undulatum,Teusaquillo,2026-07-27,2026,4.631749,-74.0823404,Exótica
+13021502000215,"Cariseco, Tres hojas",Billia rosea,Teusaquillo,2026-03-02,2026,4.6341428,-74.0773203,Nativa
+13021601000039,Acacia morada,Acacia baileyana,Teusaquillo,2026-02-05,2026,4.6385343,-74.0733755,Exótica
+13021601000133,Acacia japonesa,Acacia melanoxylon,Teusaquillo,2024-07-18,2024,4.6338439,-74.0748858,Exótica
+13021602000020,Aligustre del Japon,Ligustrum japonicum,Teusaquillo,2026-02-25,2026,4.6414334,-74.0724645,Exótica
+13021603000328,Caucho benjamin,Ficus benjamina,Teusaquillo,2024-12-10,2024,4.6428951,-74.0701044,Exótica
+13021702000208,Sietecueros real,Tibouchina lepidota,Teusaquillo,2026-06-25,2026,4.6318657,-74.0685763,Nativa
+13021705000034,Sauco,Sambucus nigra,Teusaquillo,2024-10-31,2024,4.6351336,-74.0700065,Exótica
+13021705000046,Sauco,Sambucus nigra,Teusaquillo,2024-10-31,2024,4.6351174,-74.0700356,Exótica
